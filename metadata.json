@@ -1,0 +1,6 @@
+{
+  "name": "NHMSC Science Club",
+  "description": "NHMSC Science Club complete app with secure role-based access control, admin panel, projects, events, announcements, learning hub, gallery, certificates, attendance, activity logs, and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
